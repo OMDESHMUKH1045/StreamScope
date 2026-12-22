@@ -1,8 +1,10 @@
 # StreamScope
 
-**OTT Content Intelligence & Analytics Platform**
+[![License: MIT](https://img.shields.io/badge/License-MIT-238636)](LICENSE) ![Python](https://img.shields.io/badge/Python-245997) ![Pandas](https://img.shields.io/badge/Pandas-563d86) ![Plotly](https://img.shields.io/badge/Plotly-116466) ![Streamlit](https://img.shields.io/badge/Streamlit-454b55)
 
-StreamScope is an interactive catalog analytics product for exploring the composition, release history, genre mix, country footprint, maturity classifications, and formats of streaming content. It pairs reusable Python data transformations with an interactive Streamlit and Plotly interface.
+[Installation](#installation) · [Run locally](#run-locally) · [Dataset and attribution](#dataset-and-attribution) · [Tests](#tests)
+
+Explore a historical Netflix catalog by country, genre, year and format. Filter the charts, inspect individual titles and export the matching rows. The included snapshot runs locally without a separate download.
 
 ## Problem statement
 
@@ -51,7 +53,9 @@ To use another CSV, set `STREAMSCOPE_DATA_PATH`. The loader requires `title` and
 Python 3.11 or later is recommended.
 
 ```bash
-python -m venv .venv
+git clone https://github.com/OMDESHMUKH1045/StreamScope.git
+cd StreamScope
+python3 -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
 ```
@@ -70,10 +74,12 @@ STREAMSCOPE_DATA_PATH=/path/to/catalog.csv streamlit run app.py
 
 Relative dataset paths resolve from the project root. The CSV is validated at startup and the app shows an actionable error if required columns are missing or the file cannot be read.
 
-Run the test suite with:
+## Tests
+
+Check the cleaning and analytics code from the repository root.
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 ## Example insights
@@ -85,15 +91,6 @@ Insights are computed from the current filtered catalog, for example:
 - The most represented production country (counting title-country entries).
 - The share of movies in the current selection.
 - The proportion of selected titles with a maturity classification.
-
-## Screenshots
-
-Screenshots can be added here after launching the app, for example:
-
-```text
-assets/overview.png
-assets/content-explorer.png
-```
 
 ## Future improvements
 
