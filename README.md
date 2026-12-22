@@ -102,3 +102,7 @@ assets/content-explorer.png
 - Add more robust country-name resolution for regional naming variants.
 - Add content-level external identifiers and drill-through links where source licensing permits.
 - Add analysis of language, franchise, and creator metadata if a compatible source provides it.
+
+## License
+
+The original source code is licensed under the [MIT License](LICENSE). The bundled Netflix catalog remains subject to its [original dataset terms](data/README.md).
